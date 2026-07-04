@@ -2,17 +2,17 @@ pipeline {
     agent any
 
     environment {
-        AZURE_APP_ID     = credentials('azure-app-id')
-        AZURE_PASSWORD   = credentials('azure-password')
-        AZURE_TENANT_ID  = credentials('azure-tenant-id')
-        AZURE_SUBSCRIPTION_ID = credentials('azure-subscription-id')
+        AZURE_APP_ID     = credentials('e867be4f-dc34-4cdd-9375-b2efc3af4881')
+        AZURE_PASSWORD   = credentials('Efx8Q~gZh6HMhm_VtqBNDwX.B4GepK058Gluhdpl')
+        AZURE_TENANT_ID  = credentials('28b7f583-372b-4bb1-866e-53bf52dfd814')
+        AZURE_SUBSCRIPTION_ID = credentials('31f7f452-c878-4f19-b118-8e52320d6e1a')
     }
 
     stages {
         stage('Checkout Code') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/<your-username>/jenkins-azure-deploy.git'
+                    url: 'https://github.com/asabhaysingh328/jenkins-azure-deploy.git'
             }
         }
 
